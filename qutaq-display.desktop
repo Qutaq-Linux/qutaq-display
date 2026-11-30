@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=Display
+Name[ru]=Монитор
+Name[uk]=Монітор
+GenericName=Display Settings
+GenericName[ru]=Настройки монитора
+GenericName[uk]=Налаштування монітора
+Comment=Configure display settings
+Comment[ru]=Настройка параметров мониторов
+Comment[uk]=Налаштування параметрів моніторів
+Exec=qutaq-display
+TryExec=qutaq-display
+Icon=preferences-desktop-display
+Terminal=false
+StartupNotify=true
+Categories=Settings;HardwareSettings;

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qutaq-display"
+version = "0.1.0"
+description = "Display settings for Qutaq Desktop and LabWC"
+requires-python = ">=3.10"
+dependencies = ["PyQt6>=6.4"]
+
+[project.scripts]
+qutaq-display = "display:main"
+
+[project.urls]
+Homepage = "https://github.com/Qutaq-Linux/qutaq-display"
+Repository = "https://github.com/Qutaq-Linux/qutaq-display"
+
+[tool.setuptools]
+py-modules = ["display"]
+
+[tool.setuptools.data-files]
+"share/applications" = ["qutaq-display.desktop"]
+"share/qutaq-display/translations" = ["translations/*.qm"]
